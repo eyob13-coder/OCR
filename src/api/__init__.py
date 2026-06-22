@@ -1,0 +1,1 @@
+"""FastAPI OCR microservice for Ethiopian Orthodox manuscript recognition."""

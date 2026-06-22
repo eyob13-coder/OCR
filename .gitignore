@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.vscode/
+htmlcov/
+.coverage
 *.egg-info/
 build/
 dist/
@@ -14,3 +17,13 @@ datasets/interim/
 datasets/processed/
 datasets/external/
 datasets/manifests/**/*.jsonl
+# Scratch and synthetic datasets
+scratch/
+data/synthetic_dataset/
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Model checkpoints
+models/*.pt
