@@ -249,6 +249,33 @@ For contributors who want to start organizing the codebase, see the proposed rep
 
 ---
 
+# What Ships Today
+
+## 1. Synthetic dataset generator (Stage 1)
+
+Generates labeled Ethiopic page images for training and evaluation.
+See [docs/dataset/synthetic-stage1.md](docs/dataset/synthetic-stage1.md) and
+public samples under `docs/dataset/samples/`.
+
+## 2. Hosted OCR API (v1 - Tesseract engine)
+
+A self-service REST API: sign up, get an API key, POST document images,
+receive recognized text. Runs anywhere Docker runs (Render/Railway/Fly free
+tiers work).
+
+- Endpoints and deployment: [docs/api.md](docs/api.md)
+- Interactive docs at `/docs` on any running instance
+
+## 3. Train your own model on Colab (free GPU)
+
+The trained CRNN+CTC model replaces Tesseract behind the same API once its
+validation CER is better.
+
+- Guide: [docs/training/colab-training.md](docs/training/colab-training.md)
+- Notebook: [notebooks/train_ocr_colab.ipynb](notebooks/train_ocr_colab.ipynb)
+
+---
+
 # Join the Mission
 
 This is more than an OCR project.

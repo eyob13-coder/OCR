@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: eotc-ocr-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: EOTC_OCR_DATABASE_URL
+        value: sqlite:///data/eotc_ocr.db
+      - key: EOTC_OCR_RATE_LIMIT_DAILY
+        value: "500"
+      - key: EOTC_OCR_RATE_LIMIT_HOURLY
+        value: "60"
+      - key: EOTC_OCR_MAX_UPLOAD_MB
+        value: "10"
+      - key: EOTC_OCR_TESSERACT_LANG
+        value: amh
+      # Set later once a model is trained in Colab:
+      # - key: EOTC_OCR_MODEL_PATH
+      #   value: /app/data/eotc_crnn_best.pt
